@@ -12,7 +12,7 @@ FileBank działa jak bank na Twoje pliki. Tworzysz **konto z hasłem**, wkładas
 
 ## ⬇️ Pobieranie
 
-1. Wejdź w **[Releases](https://github.com/YOUR-USERNAME/filebank/releases/latest)**.
+1. Wejdź w **[Releases](https://github.com/PEPEgti/Filebank/releases/latest)**.
 2. Pobierz **FileBank.exe**.
 3. Kliknij go dwa razy. Nie trzeba nic instalować.
 
@@ -41,7 +41,7 @@ FileBank działa jak bank na Twoje pliki. Tworzysz **konto z hasłem**, wkładas
 
 ## 🐞 Problem albo pomysł?
 
-Otwórz [Issue](https://github.com/PEPEgti/filebank/issues) i opisz, co się stało.
+Otwórz [Issue](https://github.com/PEPEgti/Filebank/issues) i opisz, co się stało.
 
 ## 📄 Licencja
 

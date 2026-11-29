@@ -29,7 +29,7 @@ FileBank działa jak bank na Twoje pliki. Tworzysz **konto z hasłem**, wkładas
 
 ## ⚙️ Jak to działa
 
-<img src="docs/how-it-works.pl.svg" alt="Jak działa FileBank" width="100%">
+<img src="how-it-works.pl.svg" alt="Jak działa FileBank" width="100%">
 
 - Każdy plik jest **zaszyfrowany** i zapisany pod **losową nazwą** w ukrytym folderze, więc nikt nie wie, co to jest.
 - Prawdziwe nazwy plików są w zaszyfrowanej liście, którą otwiera tylko Twoje hasło.

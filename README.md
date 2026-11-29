@@ -1,49 +1,48 @@
 # 🏦 FileBank
 
-**Schowaj swoje pliki za hasłem.**
+**Hide your files behind a password.**
 
 [English](README.md) · [Polski](README.pl.md)
 
-<!-- Dodaj tu zrzut ekranu aplikacji: ![FileBank](docs/screenshot.png) -->
+<!-- Add a screenshot of the app here: ![FileBank](docs/screenshot.png) -->
 
-## Co to jest?
+## What is it?
 
-FileBank działa jak bank na Twoje pliki. Tworzysz **konto z hasłem**, wkładasz do niego pliki i one **znikają z pulpitu i z folderów**. Zobaczysz je i otworzysz tylko po zalogowaniu w aplikacji.
+FileBank works like a bank for your files. You create an **account with a password**, put files inside, and they **disappear from your Desktop and folders**. You can only see and open them by logging in to the app.
 
-## ⬇️ Pobieranie
+## ⬇️ Download
 
-1. Wejdź w **[Releases](https://github.com/YOUR-USERNAME/filebank/releases/latest)**.
-2. Pobierz **FileBank.exe**.
-3. Kliknij go dwa razy. Nie trzeba nic instalować.
+1. Go to **[Releases](https://github.com/YOUR-USERNAME/filebank/releases/latest)**.
+2. Download **FileBank.exe**.
+3. Double-click it. No installation needed.
 
-> Windows może pokazać „System Windows ochronił ten komputer”. Kliknij **Więcej informacji → Uruchom mimo to**. Tak jest z każdą małą aplikacją, która nie jest podpisana cyfrowo.
+> Windows may show "Windows protected your PC". Click **More info → Run anyway**. It happens with every small app that isn't digitally signed.
 
-## 📖 Jak używać
+## 📖 How to use
 
-1. Wejdź w zakładkę **Nowe konto**, wpisz nazwę i hasło i utwórz konto.
-2. Zaloguj się i kliknij **Dodaj pliki**. Aplikacja może też usunąć oryginały, żeby pliki były tylko w banku.
-3. Kliknij plik **dwa razy**, żeby go otworzyć. Jeśli go edytujesz, zmiany zapiszą się same.
-4. Przyciskami możesz **zmienić nazwę**, **wyeksportować** (wyjąć kopię na zewnątrz) albo **usunąć** pliki.
-5. Kliknij **Nazwa**, **Rozmiar** lub **Dodano** na górze listy, żeby ją posortować.
-6. Język (English / Polski) i motyw (jasny / ciemny) zmienisz w prawym górnym rogu.
+1. Open the **New account** tab, type a name and a password, and create the account.
+2. Log in and click **Add files**. The app can also delete the originals for you, so the files exist only in the bank.
+3. **Double-click** a file to open it. If you edit it, changes are saved automatically.
+4. Use the buttons to **Rename**, **Export** (get a copy back out) or **Delete** files.
+5. Click **Name**, **Size** or **Added** at the top of the list to sort it.
+6. Change the language (English / Polski) and the theme (light / dark) in the top right corner.
 
-## ⚙️ Jak to działa
+## ⚙️ How it works
 
-<img src="how-it-works.pl.svg" alt="Jak działa FileBank" width="100%">
+<img src="how-it-works.svg" alt="How FileBank works" width="100%">
 
-- Każdy plik jest **zaszyfrowany** i zapisany pod **losową nazwą** w ukrytym folderze, więc nikt nie wie, co to jest.
-- Prawdziwe nazwy plików są w zaszyfrowanej liście, którą otwiera tylko Twoje hasło.
-- Gdy otwierasz plik, powstaje tymczasowa kopia, żeby zwykłe programy mogły go odczytać. Znika po wylogowaniu.
+- Every file is **encrypted** and saved under a **random name** in a hidden folder, so nobody can tell what it is.
+- The real file names are kept in an encrypted list that only opens with your password.
+- When you open a file, a temporary copy is created so your normal programs can read it. It is removed when you log out.
 
-## ⚠️ Warto wiedzieć
+## ⚠️ Good to know
 
-- **Zapomniałeś hasła? Pliki przepadły.** Nie ma odzyskiwania.
-- FileBank świetnie chroni pliki przed rodziną i ciekawskimi. **Nie** jest przeznaczony do tajnych danych.
+- **Forgot your password? The files are lost.** There is no recovery.
 
-## 🐞 Problem albo pomysł?
+## 🐞 Problems or ideas?
 
-Otwórz [Issue](https://github.com/PEPEgti/filebank/issues) i opisz, co się stało.
+Open an [Issue](https://github.com/PEPEgti/filebank/issues) and describe what happened.
 
-## 📄 Licencja
+## 📄 License
 
-Copyright © 2026 PEPEgti. Za darmo do użytku prywatnego. Szczegóły w [LICENSE](LICENSE).
+Copyright © 2026 PEPEgti. Free for personal use. See [LICENSE](LICENSE).

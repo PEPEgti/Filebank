@@ -38,7 +38,6 @@ FileBank działa jak bank na Twoje pliki. Tworzysz **konto z hasłem**, wkładas
 ## ⚠️ Warto wiedzieć
 
 - **Zapomniałeś hasła? Pliki przepadły.** Nie ma odzyskiwania.
-- FileBank świetnie chroni pliki przed rodziną i ciekawskimi. **Nie** jest przeznaczony do tajnych danych.
 
 ## 🐞 Problem albo pomysł?
 

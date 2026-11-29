@@ -12,7 +12,7 @@ FileBank works like a bank for your files. You create an **account with a passwo
 
 ## ⬇️ Download
 
-1. Go to **[Releases](https://github.com/YOUR-USERNAME/filebank/releases/latest)**.
+1. Go to **[Releases](https://github.com/PEPEgti/Filebank/releases/latest)**.
 2. Download **FileBank.exe**.
 3. Double-click it. No installation needed.
 
@@ -41,7 +41,7 @@ FileBank works like a bank for your files. You create an **account with a passwo
 
 ## 🐞 Problems or ideas?
 
-Open an [Issue](https://github.com/PEPEgti/filebank/issues) and describe what happened.
+Open an [Issue](https://github.com/PEPEgti/Filebank/issues) and describe what happened.
 
 ## 📄 License
 

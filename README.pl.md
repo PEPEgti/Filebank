@@ -29,7 +29,7 @@ FileBank działa jak bank na Twoje pliki. Tworzysz **konto z hasłem**, wkładas
 
 ## ⚙️ Jak to działa
 
-<img src="docs/how-it-works.pl.svg" alt="Jak działa FileBank" width="100%">
+<img src="how-it-works.pl.svg" alt="Jak działa FileBank" width="100%">
 
 - Każdy plik jest **zaszyfrowany** i zapisany pod **losową nazwą** w ukrytym folderze, więc nikt nie wie, co to jest.
 - Prawdziwe nazwy plików są w zaszyfrowanej liście, którą otwiera tylko Twoje hasło.
@@ -42,8 +42,8 @@ FileBank działa jak bank na Twoje pliki. Tworzysz **konto z hasłem**, wkładas
 
 ## 🐞 Problem albo pomysł?
 
-Otwórz [Issue](https://github.com/YOUR-USERNAME/filebank/issues) i opisz, co się stało.
+Otwórz [Issue](https://github.com/PEPEgti/filebank/issues) i opisz, co się stało.
 
 ## 📄 Licencja
 
-Copyright © 2026 YOUR NAME. Za darmo do użytku prywatnego. Szczegóły w [LICENSE](LICENSE).
+Copyright © 2026 PEPEgti. Za darmo do użytku prywatnego. Szczegóły w [LICENSE](LICENSE).

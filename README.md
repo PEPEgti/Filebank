@@ -42,8 +42,8 @@ FileBank działa jak bank na Twoje pliki. Tworzysz **konto z hasłem**, wkładas
 
 ## 🐞 Problem albo pomysł?
 
-Otwórz [Issue](https://github.com/YOUR-USERNAME/filebank/issues) i opisz, co się stało.
+Otwórz [Issue](https://github.com/PEPEgti/filebank/issues) i opisz, co się stało.
 
 ## 📄 Licencja
 
-Copyright © 2026 YOUR NAME. Za darmo do użytku prywatnego. Szczegóły w [LICENSE](LICENSE).
+Copyright © 2026 PEPEgti. Za darmo do użytku prywatnego. Szczegóły w [LICENSE](LICENSE).
